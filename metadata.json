@@ -1,0 +1,5 @@
+{
+  "name": "User Story Generator",
+  "description": "An AI-powered tool to generate Agile User Stories from natural language.",
+  "requestFramePermissions": []
+}
